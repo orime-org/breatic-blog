@@ -24,6 +24,22 @@ These are upper limits. A run can return fewer pictures. If you need six, start 
 
 > Show the brass lamp in a study, a bedroom, a kitchen, a hallway, a library and a dining room. Keep the shape of the shade and the height of the stand consistent. Use warm light coming in from a window on the left.
 
+## Storyboard a café scene
+
+The lamp moves from room to room. For a storyboard, try keeping the room still and moving the camera. Select a picture of the café on the canvas, choose **Make a set** and set the maximum to **3**. You can try this with just the original picture.
+
+> Make three separate shots of this café. Start with a wide shot from the doorway looking towards the counter. Then look back at the entrance from behind the counter. For the third shot, look down from above the tables. Keep the red stool at the end of the green counter nearest the window, with the brass lamp directly above it.
+
+Pick landmarks you can see in your own picture. A reverse shot can put the stool on the other side of the frame. Check that it still sits under the lamp at the window end of the counter. The model has to imagine parts of the room outside the original frame.
+
+## Try three looks for one character
+
+Suppose a courier walks into the café. To choose a costume, start a new set with a full-length picture of the courier. Keep the maximum at **3** and hold the pose and framing steady so you can compare the outfits side by side.
+
+> Make three separate full-length portraits of the same courier facing the camera. Keep the face, short black hair, yellow shoulder bag and plain grey background the same. Dress the courier in a denim jacket in the first picture, a red raincoat in the second and a padded winter coat in the third.
+
+Once you pick an outfit, use that picture to start another set. Ask for front, side and back views in the same outfit. Check details like which shoulder the bag hangs from before using the views as a character sheet.
+
 ## The same rule in two places
 
 The canvas [subtracts the selected references](https://github.com/orime-org/breatic/blob/335b74f9252c6367eaeb9ddd7a1aac73c253c055/packages/web/src/spaces/canvas/mini-tool/mini-tool-view.ts#L223-L227) from the maximum of 14. If you ask for four pictures and add nine references, the request still says four. If you ask for fourteen and add the same references, the [canvas sends five](https://github.com/orime-org/breatic/blob/335b74f9252c6367eaeb9ddd7a1aac73c253c055/packages/web/src/spaces/canvas/mini-tool/__tests__/batch-seven-view.test.ts#L119-L125).
